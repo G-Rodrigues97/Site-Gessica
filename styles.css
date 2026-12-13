@@ -134,7 +134,7 @@ button { font: inherit; }
 .about-layout { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(42px, 8vw, 100px); }
 .about-image {
   position: relative; min-height: 420px; overflow: hidden;
-  background: linear-gradient(0deg, rgba(13,12,10,.35), rgba(13,12,10,.08)), url("https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=85") center/cover, var(--forest);
+  background: linear-gradient(0deg, rgba(13,12,10,.35), rgba(13,12,10,.08)), url("assets/sobre-gessica.png") center/cover, var(--forest);
 }
 .about-image::after { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(212,175,55,.5); pointer-events: none; }
 .about-copy h2 { margin: 0 0 20px; font: 500 clamp(31px, 4vw, 45px)/1.22 var(--display); }
